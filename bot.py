@@ -14,7 +14,7 @@ dp = Dispatcher()
 START_TEXT = (
     "Привет! Это игра команды «ПЛАМЯ» 🔥\n\n"
     "У каждого есть своя искра. Иногда ей нужно лишь немного помочь, чтобы разгореться.\n\n"
-    "Нажимай «Старт», присоединяйся к игре и приходи голосовать за нас 25 декабря!"
+    "Нажимай «Старт», присоединяйся к игре и приходи голосовать за нас <b>25 декабря!<b>"
 )
 
 @dp.message(CommandStart())
@@ -22,7 +22,7 @@ async def start(message: Message):
     kb = InlineKeyboardMarkup(inline_keyboard=[
         [InlineKeyboardButton(text="🔥 Старт", web_app=WebAppInfo(url=WEBAPP_URL))]
     ])
-    await message.answer(START_TEXT, reply_markup=kb)
+    await message.answer(START_TEXT, reply_markup=kb, parse_mode="HTML")
 
 @dp.message()
 async def on_message(message: Message):
