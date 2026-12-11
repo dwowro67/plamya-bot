@@ -15,7 +15,7 @@ from aiogram.types import (
 
 logging.basicConfig(level=logging.INFO)
 
-TOKEN = os.getenv("BOT_TOKEN") or "9153734959:AAGxrle1kFd5KLLLn0BbT1tJGpjwbMyVgqw"
+TOKEN = "9153734959:AAGxrle1kFd5KLLLn0BbT1tJGpjwbMyVgqw"
 ADMIN_ID = 5726944865
 WEBAPP_URL = "https://dwowro67.github.io/plamya-game/"
 
