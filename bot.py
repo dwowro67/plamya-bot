@@ -6,7 +6,7 @@ from aiogram.types import Message, WebAppInfo, InlineKeyboardMarkup, InlineKeybo
 
 TOKEN = "9153734959:AAGXQ7GGnC73rt7cHvoiZivuwL6Z0Effdc8"
 ADMIN_ID = 5726944865
-WEBAPP_URL = "https://plhsf.netlify.app/"
+WEBAPP_URL = "https://dwowro67.github.io/plamya-game/"
 
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
